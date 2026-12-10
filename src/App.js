@@ -8,9 +8,9 @@ function App() {
       <header className="App-header">
         <h1>Jojo's Sudoku Solver</h1>
       </header>
-      <body>
+      <main>
         <Sudoku/>
-      </body>
+      </main>
     </div>
   );
 }
