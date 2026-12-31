@@ -1,5 +1,5 @@
 import React from 'react';
-import Square from './Square.js'
+import Square from './Square.jsx'
 
 export default class Box extends React.Component {
     renderSquare(i) {
